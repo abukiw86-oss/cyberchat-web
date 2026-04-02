@@ -4,8 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Live_Demo-Success?style=for-the-badge&logo=google-chrome&logoColor=white&link=https://cyberchat.unaux.com/" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> 
 </p>
 
 **CyberChat** is a lightweight, real-time web messaging application designed for speed, privacy, and seamless communication. Built as a full-stack solution, it demonstrates how to handle real-time data flow and secure authentication within a shared hosting environment.
